@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WakeUp - 目覚ましアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>WakeUp<span>.</span></h1>
+            <p>YOUR PERSONAL ALARM</p>
+        </header>
+
+        <main>
+            <section class="clock-card">
+                <p class="label">CURRENT TIME</p>
+                <div id="clock">00:00:00</div>
+                <div id="date">----年--月--日</div>
+            </section>
+
+            <section class="alarm-card">
+                <h2>アラーム設定</h2>
+
+                <label for="alarmTime">起床時刻</label>
+                <input type="time" id="alarmTime">
+
+                <div class="buttons">
+                    <button id="setAlarm">アラームを設定</button>
+                    <button id="toggleAlarm" class="off">
+                        OFF
+                    </button>
+                </div>
+
+                <p id="status">アラームは設定されていません</p>
+            </section>
+
+            <section class="stop-card">
+                <button id="stopAlarm">アラームを停止</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>WakeUp © 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
